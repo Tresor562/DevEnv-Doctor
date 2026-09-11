@@ -1,0 +1,9 @@
+name: NexPlayer Runner Test
+on:
+  push:
+    branches: [nexplayer-pass5-apk-build]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo runner-ok
