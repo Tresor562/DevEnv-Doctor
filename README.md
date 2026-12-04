@@ -36,3 +36,5 @@ Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hon
 
 Public project reference: [DevEnv Doctor on GitHub](https://github.com/Tresor562/DevEnv-Doctor).
 Developer profile: [HONTYX / HONTONNOU Trésor](https://github.com/Tresor562). Organization reference: [HONTAVYR](https://hontavyr.vercel.app/).
+
+**Official project reference / Présentation officielle :** [HONTAVYR — devenv-doctor](https://hontavyr.vercel.app/ecosystem/devenv-doctor).
